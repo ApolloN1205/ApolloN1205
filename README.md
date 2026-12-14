@@ -7,6 +7,10 @@ I'm a student interested in how technology works beneath the surface - from soft
 My interests currently sit around cybersecurity, software engineering, Python development, application design and data visualisation.
 
 <p align="center">
+  <strong>Explore my portfolio:</strong> <a href="https://crimsonthread.dev">CrimsonThread</a>
+</p>
+
+<p align="center">
   <img src="assets/crimson-circuit.svg" width="100%" alt="Animated crimson circuit line" />
 </p>
 
