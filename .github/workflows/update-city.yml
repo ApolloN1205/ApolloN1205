@@ -8,15 +8,20 @@ on:
       - ".github/workflows/update-city.yml"
       - "scripts/generate_contribution_city.py"
   schedule:
-    - cron: "23 4 * * *"
+    - cron: "17 0 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: contribution-city
+  cancel-in-progress: true
+
 jobs:
   render-city:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v4
