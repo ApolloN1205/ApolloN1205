@@ -2,7 +2,7 @@
 
 **Sixth-form student · Computer Science · Cybersecurity · Software Development**
 
-I'm a student interested in how technology works beneath the surface — from software and systems to cybersecurity. I enjoy taking ideas from an initial concept through building, testing and iteration, and using practical projects to explore unfamiliar technologies.
+I'm a student interested in how technology works beneath the surface - from software and systems to cybersecurity. I enjoy taking ideas from an initial concept through building, testing and iteration, and using practical projects to explore unfamiliar technologies.
 
 My interests currently sit around cybersecurity, software engineering, Python development, application design and data visualisation.
 
