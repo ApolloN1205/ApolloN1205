@@ -69,9 +69,8 @@ A selection of things I'm building, experimenting with and learning from.
 
 - **GitHub:** [@ApolloN1205](https://github.com/ApolloN1205)
 - **Projects:** [Browse all repositories](https://github.com/ApolloN1205?tab=repositories)
-- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
-- **Portfolio:** [CrimsonThread](YOUR_PORTFOLIO_URL)
+- **Project archive:** [Browse all repositories](https://github.com/ApolloN1205?tab=repositories)
 
 <p align="center">
-  <sub><code>END OF TRANSMISSION // APOllON1205</code></sub>
+  <sub><code>END OF TRANSMISSION // APOLLON1205</code></sub>
 </p>
