@@ -1,6 +1,12 @@
 name: Update crimson contribution city
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/update-city.yml"
+      - "scripts/generate_contribution_city.py"
   schedule:
     - cron: "23 4 * * *"
   workflow_dispatch:
@@ -14,81 +20,12 @@ jobs:
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v4
-      - name: Generate isometric contribution city
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_LOGIN: ${{ github.repository_owner }}
-        run: |
-          python - <<'PY'
-          import json, os, urllib.request, html
-
-          login = os.environ["GH_LOGIN"]
-          query = """
-          query($login: String!) {
-            user(login: $login) {
-              contributionsCollection {
-                contributionCalendar {
-                  weeks {
-                    contributionDays { date contributionCount }
-                  }
-                }
-              }
-            }
-          }
-          """
-          body = json.dumps({"query": query, "variables": {"login": login}}).encode()
-          request = urllib.request.Request(
-              "https://api.github.com/graphql",
-              data=body,
-              headers={
-                  "Authorization": "bearer " + os.environ["GH_TOKEN"],
-                  "Content-Type": "application/json",
-                  "User-Agent": "crimson-contribution-city"
-              }
-          )
-          with urllib.request.urlopen(request) as response:
-              result = json.load(response)
-          if result.get("errors"):
-              raise RuntimeError("GitHub GraphQL error: " + str(result["errors"]))
-
-          weeks = result["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
-          days = [day for week in weeks for day in week["contributionDays"]][-364:]
-          svg = [
-              '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 390">',
-              '<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#10090e"/><stop offset="1" stop-color="#07070a"/></linearGradient></defs>',
-              '<rect width="1100" height="390" rx="12" fill="url(#bg)"/>',
-              '<text x="30" y="29" fill="#ff526b" font-family="monospace" font-size="14">CONTRIBUTION CITY // LAST 52 WEEKS</text>',
-              '<g fill="none" stroke="#401322" stroke-width="1" opacity=".65"><path d="M35 300L550 80L1065 300L550 365Z"/></g>'
-          ]
-          for index, day in enumerate(days):
-              col, row = divmod(index, 7)
-              x = 45 + col * 19 - row * 5
-              base_y = 285 - col * 1.5 + row * 9
-              count = int(day["contributionCount"])
-              height = min(76, count * 8)
-              if count == 0:
-                  front, side, top = "#251018", "#170a10", "#38101d"
-              elif count < 3:
-                  front, side, top = "#762039", "#491225", "#a62a48"
-              elif count < 6:
-                  front, side, top = "#bd294b", "#74172f", "#ed3c5b"
-              else:
-                  front, side, top = "#f04459", "#8c1833", "#ff8291"
-              safe_date = html.escape(day["date"])
-              svg.append(
-                  f'<g><title>{safe_date}: {count} contributions</title>'
-                  f'<path d="M{x} {base_y-height} l10 -5 v{height} l-10 5Z" fill="{front}"/>'
-                  f'<path d="M{x+10} {base_y-height-5} l6 4 v{height} l-6 -4Z" fill="{side}"/>'
-                  f'<path d="M{x} {base_y-height} l6 -4 l10 -1 l-6 5Z" fill="{top}"/></g>'
-              )
-          svg.append('<text x="30" y="375" fill="#a65a6a" font-family="monospace" font-size="11">TOWER HEIGHT = DAILY CONTRIBUTIONS // SOURCE: GITHUB CONTRIBUTION CALENDAR</text></svg>')
-          with open("assets/contribution-city.svg", "w", encoding="utf-8") as file:
-              file.write("".join(svg))
-          PY
+      - name: Generate contribution city
+        run: python scripts/generate_contribution_city.py
       - name: Commit updated city
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/contribution-city.svg
-          git diff --cached --quiet || git commit -m "chore: update crimson contribution city"
+          git diff --cached --quiet || git commit -m "chore: update contribution city"
           git push
