@@ -21,7 +21,10 @@ class ContributionParser(HTMLParser):
             label = attrs.get("aria-label", "")
             if count is None:
                 match = re.search(r"(\d+) contributions?", label)
-                count = match.group(1) if match else None
+                if match:
+                    count = match.group(1)
+                elif "no contributions" in label.lower() or attrs.get("data-level") == "0":
+                    count = "0"
             if count is not None:
                 self.days[day] = int(count)
         if self.active_date and tag in ("title", "tool-tip"):
