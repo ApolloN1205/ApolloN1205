@@ -38,7 +38,7 @@ A selection of things I'm building, experimenting with and learning from.
 | [**Chromecryption**](https://github.com/ApolloN1205/Chromecryption) | An exploration of cryptography and software development. | Python · Security |
 | [**Vampiric Mirror**](https://github.com/ApolloN1205/Vampiric-Mirror) | An experimental project exploring security concepts. | Cybersecurity |
 
-**CHRONOS** — an offline-first revision timetable application featuring weighted scheduling, custom timetable layouts, revision insights, local backups and printable exports. Its source is not currently linked here.
+**CHRONOS** - an offline-first revision timetable application featuring weighted scheduling, custom timetable layouts, revision insights, local backups and printable exports. Its source is not currently linked here.
 
 ---
 
