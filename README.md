@@ -19,10 +19,10 @@ My interests currently sit around cybersecurity, software engineering, Python de
 ## 01 / CONTRIBUTION CITY
 
 <p align="center">
-  <img src="assets/contribution-city.svg" width="100%" alt="Isometric 3D crimson contribution city generated from GitHub contribution data" />
+  <img src="assets/contribution-city.svg" width="100%" alt="Isometric crimson city built from daily GitHub contributions" />
 </p>
 
-<p align="center"><sub>A year of GitHub activity, reimagined as a crimson cyberpunk city. Each tower represents a day; height and illumination represent contribution volume.</sub></p>
+<p align="center"><sub>Each tower represents a calendar day, with its height and colour reflecting the number of contributions.</sub></p>
 
 ---
 
@@ -69,8 +69,3 @@ A selection of things I'm building, experimenting with and learning from.
 
 - **GitHub:** [@ApolloN1205](https://github.com/ApolloN1205)
 - **Projects:** [Browse all repositories](https://github.com/ApolloN1205?tab=repositories)
-- **Project archive:** [Browse all repositories](https://github.com/ApolloN1205?tab=repositories)
-
-<p align="center">
-  <sub><code>END OF TRANSMISSION // APOLLON1205</code></sub>
-</p>
