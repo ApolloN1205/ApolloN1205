@@ -9,7 +9,7 @@
 <rect width="1240" height="570" rx="18" fill="url(#bg)"/>
 <path d="M28 62 H1212" stroke="#4a172a" stroke-width="1"/>
 <text x="34" y="38" fill="#ff526f" font-family="monospace" font-size="16" letter-spacing="3">CRIMSON / CONTRIBUTION CITY</text>
-<text x="1206" y="38" fill="#d17a8c" font-family="monospace" font-size="12" text-anchor="end">96 CONTRIBUTIONS  /  53 WEEKS</text>
+<text x="1206" y="38" fill="#d17a8c" font-family="monospace" font-size="12" text-anchor="end">100 CONTRIBUTIONS  /  53 WEEKS</text>
 <text x="34" y="82" fill="#8d5262" font-family="monospace" font-size="10" letter-spacing="1">DAILY ACTIVITY // OLDEST → LATEST</text>
 <path d="M30 510 H1210" stroke="url(#horizon)" stroke-width="1"/>
 <polygon points="112.0,392.0 1126.0,280.2 1078.0,370.2 64.0,482.0" fill="#120a12" fill-opacity=".72" stroke="#572036" stroke-width="1"/>
@@ -1969,19 +1969,25 @@
 <path d="M1136.0 272.2 l6 4 v3 l-6 -4 Z" fill="#160b10"/>
 <path d="M1126.0 277.2 l6 -4 l10 -1 l-6 5 Z" fill="#351321"/>
 </g>
-<g><title>Monday 14 December 2026: 14 contributions</title>
-<path d="M1118.0 236.2 l10 -5 v59 l-10 5 Z" fill="#fa4264" stroke="#ff526f" stroke-opacity=".22" stroke-width=".45"/>
-<path d="M1128.0 231.2 l6 4 v59 l-6 -4 Z" fill="#a51d40"/>
-<path d="M1118.0 236.2 l6 -4 l10 -1 l-6 5 Z" fill="#ff8298"/>
+<g><title>Monday 14 December 2026: 18 contributions</title>
+<path d="M1118.0 228.2 l10 -5 v67 l-10 5 Z" fill="#fa4264" stroke="#ff526f" stroke-opacity=".22" stroke-width=".45"/>
+<path d="M1128.0 223.2 l6 4 v67 l-6 -4 Z" fill="#a51d40"/>
+<path d="M1118.0 228.2 l6 -4 l10 -1 l-6 5 Z" fill="#ff8298"/>
 <path d="M1120.0 286.2 l4 -2 v3 l-4 2 Z" fill="#ffc0cb" opacity=".9"/>
 <path d="M1120.0 277.2 l4 -2 v3 l-4 2 Z" fill="#ffc0cb" opacity=".9"/>
 <path d="M1120.0 268.2 l4 -2 v3 l-4 2 Z" fill="#ffc0cb" opacity=".9"/>
 <path d="M1120.0 259.2 l4 -2 v3 l-4 2 Z" fill="#ffc0cb" opacity=".9"/>
 <path d="M1120.0 250.2 l4 -2 v3 l-4 2 Z" fill="#ffc0cb" opacity=".9"/>
-<path d="M1130.0 241.2 v47" stroke="#ff6b86" stroke-width=".8" opacity=".8"/>
-<path d="M1123.0 236.2 V224.2" stroke="#ff526f" stroke-width="1" opacity=".9"/>
-<circle cx="1123.0" cy="224.2" r="2" fill="#ff8da0"/>
-<circle cx="1123.0" cy="224.2" r="5" fill="#ff315c" opacity=".35" filter="url(#soft-glow)"/>
+<path d="M1120.0 241.2 l4 -2 v3 l-4 2 Z" fill="#ffc0cb" opacity=".9"/>
+<path d="M1130.0 233.2 v55" stroke="#ff6b86" stroke-width=".8" opacity=".8"/>
+<path d="M1123.0 228.2 V216.2" stroke="#ff526f" stroke-width="1" opacity=".9"/>
+<circle cx="1123.0" cy="216.2" r="2" fill="#ff8da0"/>
+<circle cx="1123.0" cy="216.2" r="5" fill="#ff315c" opacity=".35" filter="url(#soft-glow)"/>
+</g>
+<g><title>Tuesday 15 December 2026: 0 contributions</title>
+<path d="M1110.0 307.2 l10 -5 v3 l-10 5 Z" fill="#241019" stroke="#ff526f" stroke-opacity=".22" stroke-width=".45"/>
+<path d="M1120.0 302.2 l6 4 v3 l-6 -4 Z" fill="#160b10"/>
+<path d="M1110.0 307.2 l6 -4 l10 -1 l-6 5 Z" fill="#351321"/>
 </g>
 <text x="28" y="395.0" fill="#a15b70" font-family="monospace" font-size="9">SUN</text>
 <text x="28" y="410.0" fill="#a15b70" font-family="monospace" font-size="9">MON</text>
@@ -2001,5 +2007,5 @@
 <text x="386" y="540" fill="#b8798a" font-family="monospace" font-size="9">6–12</text>
 <rect x="456" y="531" width="10" height="10" rx="1" fill="#fa4264" stroke="#ff526f" stroke-opacity=".35"/>
 <text x="472" y="540" fill="#b8798a" font-family="monospace" font-size="9">13+</text>
-<text x="1206" y="540" fill="#704252" font-family="monospace" font-size="9" text-anchor="end">14 Dec 2025 — 14 Dec 2026</text>
+<text x="1206" y="540" fill="#704252" font-family="monospace" font-size="9" text-anchor="end">14 Dec 2025 — 15 Dec 2026</text>
 </svg>
